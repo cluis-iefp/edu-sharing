@@ -13,7 +13,6 @@ usados no piloto do IEFP.
 | Novo no edu-sharing | [Enquadramento](docs/01-enquadramento.md) |
 | **Curador** — carrego, completo e valido documentos | [Guia do curador](docs/04-guia-do-curador.md) |
 | **Formador** — uso os documentos nas disciplinas Moodle | [Guia do formador](docs/05-guia-do-formador.md) |
-|
 
 ## Índice
 

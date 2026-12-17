@@ -6,6 +6,25 @@ Versão 1.0 · 17/12/2026
 
 Resumo em português da documentação oficial do edu-sharing (versão 9.1), sem a instalação. Os nomes dos menus ficam em inglês, como na documentação; no ecrã podem aparecer traduzidos.
 
+## Índice
+
+- [1. O que é](#1-o-que-é)
+- [2. Área de trabalho](#2-área-de-trabalho)
+- [3. Pesquisa](#3-pesquisa)
+- [4. Coleções](#4-coleções)
+- [5. Permissões, partilha e licenças](#5-permissões-partilha-e-licenças)
+- [6. Revisão (workflow) e QR](#6-revisão-workflow-e-qr)
+- [7. Moodle](#7-moodle)
+- [8. Administração](#8-administração)
+- [8.1 Organizações, grupos e utilizadores](#81-organizações-grupos-e-utilizadores)
+- [8.2 Permissões de funções](#82-permissões-de-funções-tool-permissions)
+- [8.3 Acesso sem conta (convidados)](#83-acesso-sem-conta-convidados)
+- [8.4 Estatísticas](#84-estatísticas)
+- [8.5 Importar e exportar](#85-importar-e-exportar)
+- [8.6 Metadados e configuração](#86-metadados-e-configuração)
+- [9. Lista rápida do administrador](#9-lista-rápida-do-administrador)
+- [Referência](#referência)
+
 ---
 
 ## 1. O que é

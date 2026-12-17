@@ -1,12 +1,23 @@
 <img src="docs/img/logo-iefp.png" alt="IEFP – Instituto do Emprego e Formação Profissional" width="320">
 
-# Manual de utilização do edu-sharing
+# Documentação do edu-sharing – Repositório IEFP
+
+Há dois manuais, para dois usos. Escolha por onde começar:
+
+| Quero… | Vá para |
+|--------|---------|
+| Usar o repositório no piloto do IEFP, como curador ou formador | **[Manual de utilização](#manual-de-utilização)** |
+| Conhecer o edu-sharing em geral e administrá-lo | **[Manual simplificado do edu-sharing](docs/manual-simplificado.md)** |
+
+---
+
+## Manual de utilização
 
 O edu-sharing é o repositório onde se guardam, uma só vez, os manuais, as fichas técnicas,
 as fichas de segurança, os vídeos, os recursos de aprendizagem e as matrizes de avaliação
 usados no piloto do IEFP.
 
-## Por onde começar
+### Por perfil
 
 | Sou… | Vá para |
 |------|---------|
@@ -14,7 +25,7 @@ usados no piloto do IEFP.
 | **Curador** — carrego, completo e valido documentos | [Guia do curador](docs/04-guia-do-curador.md) |
 | **Formador** — uso os documentos nas disciplinas Moodle | [Guia do formador](docs/05-guia-do-formador.md) |
 
-## Índice
+### Índice
 
 1. **[Enquadramento](docs/01-enquadramento.md)**
 2. **[Como funciona](docs/02-como-funciona.md)**
@@ -36,8 +47,26 @@ usados no piloto do IEFP.
    - [Quando encontrar um erro](docs/05-guia-do-formador.md#quando-encontrar-um-erro)
 6. **[Fontes](docs/06-fontes.md)**
 
-## Histórico do documento
+### Histórico do documento
 
 | Versão | Data | Autor | O que mudou |
 |--------|------|-------|-------------|
 | 1.0 | 15/12/2026 | | Primeira versão. |
+
+---
+
+## Manual simplificado do edu-sharing
+
+Resumo em português da documentação oficial do edu-sharing (versão 9.1), sem a instalação, com um capítulo de administração.
+
+**[Abrir o Manual simplificado](docs/manual-simplificado.md)**
+
+1. O que é
+2. Área de trabalho
+3. Pesquisa
+4. Coleções
+5. Permissões, partilha e licenças
+6. Revisão (workflow) e QR
+7. Moodle
+8. Administração: organizações, grupos, utilizadores, permissões de funções, convidados, estatísticas, importação e metadados
+9. Lista rápida do administrador

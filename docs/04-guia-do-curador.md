@@ -12,21 +12,26 @@ códigos QR.
 1.  Entre no edu-sharing e abra a área de trabalho → Ficheiros
     partilhados → Repositório IEFP → Equipamentos.
 
-2.  Abra a pasta certa: **Área → Centro → Marca → Modelo**.
+2.  Abra a pasta do modelo: **Área → Marca → Modelo**.
 
-3.  Se o modelo ainda não existir nesse centro, crie a pasta da marca e
-    a do modelo e preencha o modelo de metadados da pasta do modelo:
-    marca, modelo, tipo de equipamento, UFCD, riscos e EPI.
+3.  Se o modelo ainda não existir, crie a pasta da marca (se faltar), a do
+    modelo e as subpastas 01 a 05. Preencha o modelo de metadados da pasta
+    do modelo: marca, modelo, tipo de equipamento, UFCD, riscos, EPI e
+    centros e salas onde existe.
 
-4.  Dentro do modelo, abra a pasta da sala onde está o equipamento. Se
-    não existir, crie-a (com as subpastas 01 a 04) e defina a Sala no
-    modelo de metadados da pasta.
+4.  Se o modelo já existir, não carregue outra vez os documentos comuns:
+    acrescente apenas o seu centro e a sua sala no campo **Centros e salas
+    onde existe**.
 
 5.  Dê ao ficheiro o nome combinado: **Marca Modelo - Tipo de documento
-    – MM-AAAA** (ex.: Daikin RXM35 - Manual – 12-2026).
+    – MM-AAAA** (ex.: Daikin RXM35 - Manual – 12-2026). Nos documentos
+    do centro, junte o centro (ex.: Daikin RXM35 - Procedimento - CFP
+    Setúbal – 12-2026).
 
-6.  Carregue o ficheiro na subpasta do tipo de documento (01 Manuais, 02
-    Fichas técnicas, 03 Segurança ou 04 Vídeos).
+6.  Carregue o ficheiro na subpasta certa: **01 a 04** se for comum a
+    todos os centros (01 Manuais, 02 Fichas técnicas, 03 Segurança, 04
+    Vídeos); **05 Documentos do centro** se for só do seu centro,
+    preenchendo o campo **Centro**.
 
 7.  Confirme os campos que vieram da pasta e preencha os restantes
     ([tabela abaixo](#o-que-vem-da-pasta-e-o-que-se-preenche)).
@@ -42,18 +47,18 @@ códigos QR.
 
 ## O que vem da pasta e o que se preenche
 
-| Campo                                                 | De onde vem                                 | Exemplo                                   |
-|-------------------------------------------------------|---------------------------------------------|-------------------------------------------|
-| Área, Tipo de recurso                                 | Herdado da pasta da área                    | Frio e Climatização; Equipamento          |
-| Centro                                                | Herdado da pasta do centro                  | Centro de Formação Profissional X         |
-| Sala                                                  | Herdado da pasta da sala (dentro do modelo) | Sala 2.05 – Oficina de frio               |
-| Marca, Modelo, Tipo de equipamento, UFCD, Riscos, EPI | Preenchido uma vez na pasta do modelo       | Daikin; RXM35; Bomba de calor; UFCD 10966 |
-| Tipo de documento, Direitos                           | Herdado da subpasta (01 a 04)               | Manual; fabricante                        |
-| Título, Descrição                                     | Preencher em cada ficheiro                  | Manual de instalação da RXM35             |
-| Origem                                                | Preencher                                   | Fabricante                                |
-| Estado                                                | Preencher                                   | Rascunho → Em validação → Validado        |
-| Validado por / data                                   | Preencher antes de publicar                 | \<nome\>; 12/2026                         |
-| Próxima revisão                                       | Preencher (opcional)                        | 12/2027                                   |
+| Campo | De onde vem | Exemplo |
+|-------|-------------|---------|
+| Área, Tipo de recurso | Herdado da pasta da área | Frio e Climatização; Equipamento |
+| Marca, Modelo, Tipo de equipamento, UFCD, Riscos, EPI | Preenchido uma vez na pasta do modelo | Daikin; RXM35; Bomba de calor; UFCD 10966 |
+| Centros e salas onde existe | Preenchido na pasta do modelo; acrescenta-se cada centro e sala | CFP Setúbal – Sala 2.05; CFP Lisboa – Oficina 3 |
+| Centro (só na 05) | Preencher em cada documento do centro | CFP Setúbal |
+| Tipo de documento, Direitos | Herdado da subpasta (01 a 05) | Manual; fabricante |
+| Título, Descrição | Preencher em cada ficheiro | Manual de instalação da RXM35 |
+| Origem | Preencher | Fabricante |
+| Estado | Preencher | Rascunho → Em validação → Validado |
+| Validado por / data | Preencher antes de publicar | (nome); 12/2026 |
+| Próxima revisão | Preencher (opcional) | 12/2027 |
 
 Os exemplos são fictícios.
 
@@ -63,8 +68,8 @@ Os exemplos são fictícios.
   documento que já existe e carregue a nova versão sobre ele. Assim, o
   Moodle e o QR continuam a apontar para o mesmo sítio.
 
-- Se o mesmo modelo existir noutras salas ou centros, atualize também
-  essas cópias ([capítulo 3](03-organizacao-dos-conteudos.md#estrutura-de-pastas)).
+- Como cada modelo tem uma só pasta, a correção chega logo a todos os
+  centros: não há cópias para atualizar.
 
 - Atualize Validado por, a data e a Próxima revisão.
 
@@ -76,29 +81,31 @@ Os exemplos são fictícios.
 
 ## Criar e afixar o código QR
 
-1.  No edu-sharing, abra a página do modelo e copie o seu link de
-    partilha.
+Há um QR por modelo. Todos os equipamentos desse modelo levam o mesmo QR.
 
-2.  Gere o QR com a ferramenta indicada pela Informática. Use sempre o
-    link da página, nunca o de um ficheiro descarregado.
+1.  No edu-sharing, abra a vista de detalhe e, no menu, escolha **QR Code
+    Link**. Se a opção não estiver disponível para a pasta do modelo, use a
+    ferramenta indicada pela Informática, sempre com o link da página e
+    nunca o de um ficheiro descarregado.
 
-3.  Imprima a etiqueta com o QR, a marca e o modelo (ex.: “Daikin
-    RXM35”).
+2.  Imprima uma etiqueta por equipamento, com o QR, a marca e o modelo
+    (ex.: “Daikin RXM35”).
 
-4.  Teste o QR com dois telemóveis diferentes antes de o afixar.
+3.  Teste o QR com dois telemóveis diferentes antes de o afixar.
 
-5.  Afixe a etiqueta junto ao equipamento, num sítio visível e protegido
-    de sujidade.
+4.  Afixe a etiqueta junto a cada equipamento, num sítio visível e
+    protegido de sujidade.
 
 ## Lista de verificação antes de publicar
 
-- [ ] O ficheiro está em Equipamentos → Área → Centro → Marca → Modelo → Sala, na subpasta certa.
+- [ ] O ficheiro está em Equipamentos → Área → Marca → Modelo, na subpasta certa (01 a 04 se for comum, 05 se for do centro).
 - [ ] O nome do ficheiro segue a regra combinada.
 - [ ] Os campos herdados estão certos e os obrigatórios estão preenchidos (incluindo UFCD).
+- [ ] O seu centro e a sua sala estão no campo Centros e salas onde existe.
 - [ ] Estado = Validado, com Validado por e data.
 - [ ] O documento está nas coleções da área, da UFCD e do centro.
 - [ ] O documento abre bem no computador e no telemóvel.
-- [ ] O QR foi testado e está afixado junto ao equipamento.
+- [ ] O QR foi testado e está afixado junto a cada equipamento do modelo.
 
 ---
 

@@ -41,6 +41,8 @@ O edu-sharing é um repositório para guardar, descrever, encontrar e partilhar 
 
 **Regra de ouro:** guarda-se uma vez, usa-se em muitos sítios. Quando se corrige um documento, a correção aparece em todo o lado.
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [2. Área de trabalho →](#2-área-de-trabalho)
+
 ---
 
 ## 2. Área de trabalho
@@ -67,6 +69,8 @@ O edu-sharing é um repositório para guardar, descrever, encontrar e partilhar 
 
 > Repor uma versão antiga muda o que o Moodle mostra, se a disciplina estiver em "versão mais recente".
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [3. Pesquisa →](#3-pesquisa)
+
 ---
 
 ## 3. Pesquisa
@@ -75,6 +79,8 @@ O edu-sharing é um repositório para guardar, descrever, encontrar e partilhar 
 - **Pesquisa avançada:** filtros definidos pelo administrador (área, tipo, UFCD...).
 - **Pesquisas guardadas:** os filtros guardam-se com um nome e podem partilhar-se.
 - **Com os resultados:** ver o detalhe, juntar a uma coleção ou ir à pasta onde o objeto está.
+
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [4. Coleções →](#4-coleções)
 
 ---
 
@@ -92,6 +98,8 @@ Uma coleção guarda **referências** aos objetos; o mesmo objeto pode estar em 
 **Criar:** Add to collection (na área de trabalho ou na pesquisa) ou, na vista de coleções, o botão de criar → escolher o tipo → título, descrição, imagem e cor → NEXT.
 
 > Estar numa coleção não dá acesso ao objeto: quem não tem permissão de leitura continua a não o ver.
+
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [5. Permissões, partilha e licenças →](#5-permissões-partilha-e-licenças)
 
 ---
 
@@ -112,6 +120,8 @@ Uma coleção guarda **referências** aos objetos; o mesmo objeto pode estar em 
 
 **Licenças:** CC0, Creative Commons (6 tipos), licença pessoal ou licenças especiais. Dar uma licença **não** torna o objeto público: publicar é um passo à parte.
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [6. Revisão (workflow) e QR →](#6-revisão-workflow-e-qr)
+
 ---
 
 ## 6. Revisão (workflow) e QR
@@ -126,6 +136,8 @@ O responsável encontra o objeto em **Assigned to me**. Tudo fica registado no h
 
 **QR:** vista de detalhe do objeto → menu de contexto → **QR Code Link**. Nos objetos que não são de domínio público nem Creative Commons, quem lê o QR tem de ter sessão iniciada.
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [7. Moodle →](#7-moodle)
+
 ---
 
 ## 7. Moodle
@@ -134,6 +146,8 @@ O responsável encontra o objeto em **Assigned to me**. Tudo fica registado no h
 - Escolhe o conteúdo na pesquisa do repositório, ou carrega um novo.
 - Escolhe a versão: **sempre a mais recente** (as correções aparecem logo) ou **a versão escolhida** (o conteúdo não muda).
 - O formando vê o conteúdo dentro da disciplina, sem conta no edu-sharing.
+
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [8. Administração →](#8-administração)
 
 ---
 
@@ -234,6 +248,8 @@ Cada vista tem datas de início e fim e um botão para descarregar os dados.
 - **Herança de metadados:** menu da pasta → *Metadata template*. Por defeito só passam Palavras-chave e Descrição; o administrador escolhe que outros campos passam. Só recebem os dados os ficheiros guardados depois.
 - **Modelos de pastas:** um XML cria de uma vez uma estrutura de pastas, com grupos e permissões.
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [9. Lista rápida do administrador →](#9-lista-rápida-do-administrador)
+
 ---
 
 ## 9. Lista rápida do administrador
@@ -248,8 +264,14 @@ Cada vista tem datas de início e fim e um botão para descarregar os dados.
 - [ ] Decidir se há modo convidado e limitar o que o convidado vê.
 - [ ] Ver as estatísticas uma vez por mês.
 
+[🏠 Início](../README.md) · [↑ Índice](#índice) · [Referência →](#referência)
+
 ---
 
 ## Referência
 
 Documentação oficial do edu-sharing, versão 9.1 (consultada em dezembro de 2026): https://docs.edu-sharing.com/en/edu-sharing-documentation/9.1/edu-sharing-overview
+
+---
+
+[🏠 Início](../README.md) · [↑ Índice](#índice)

@@ -6,17 +6,16 @@
 
 ## Estrutura de pastas
 
-Os documentos ficam nestas pastas:
+A organização vai do geral para o particular: área, marca, modelo e tipo de documento. Cada modelo tem uma só pasta, usada por todos os centros, porque os manuais e as fichas são iguais em todos eles.
 
-![Estrutura de pastas do Repositório IEFP](img/estrutura-pastas.png)
+![Estrutura de pastas do Repositório IEFP](img/estrutura-pastas.svg)
 
-O administrador cria as pastas de centro. Os curadores criam as pastas
-de marca, modelo e sala à medida que entram equipamentos.
+- **01 Manuais, 02 Fichas técnicas, 03 Segurança e 04 Vídeos** guardam os documentos comuns, iguais em todos os centros (normalmente os do fabricante).
+- **05 Documentos do centro** guarda só o que muda de um centro para outro: um procedimento da oficina, uma ficha de segurança local ou um vídeo gravado no centro.
 
-**Atenção:** se o mesmo modelo existir em várias salas de formação ou
-centros, os documentos repetem-se. Para não haver versões diferentes, o
-curador atualiza todas as cópias, ou a coleção do modelo aponta para uma
-cópia de referência.
+Os curadores criam as pastas de marca e de modelo quando entra um modelo novo.
+
+**Atenção:** os centros e as salas não são pastas. Registam-se no campo **Centros e salas onde existe**, na pasta do modelo. Os documentos da 05 indicam o seu centro no campo **Centro**. Assim, cada centro vê os documentos comuns e os seus.
 
 ## Coleções
 
@@ -29,7 +28,7 @@ subcoleções.
 | Recursos de aprendizagem | Área de educação e formação → Qualificação | Organização                  | Curadores                     |
 | Matrizes de avaliação    | Curso → UFCD                               | Grupos com acesso a matrizes | Coordenação pedagógica        |
 | Por UFCD                 | Uma por UFCD do piloto                     | Organização                  | Curadores (depois por script) |
-| Por centro               | Uma por centro, com subcoleção por sala    | Organização                  | Curadores (depois por script) |
+| Por centro               | Modelos e documentos do centro              | Organização                  | Curadores (depois por script) |
 
 As matrizes de avaliação só aparecem a quem tem permissão para as ver,
 mesmo dentro de uma coleção.
